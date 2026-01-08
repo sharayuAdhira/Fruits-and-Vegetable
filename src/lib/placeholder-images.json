@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "apple",
+      "description": "A crisp red apple",
+      "imageUrl": "https://images.unsplash.com/photo-1552255349-450c59a5ec8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZWQlMjBhcHBsZXxlbnwwfHx8fDE3Njc3OTYxNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red apple"
+    },
+    {
+      "id": "banana",
+      "description": "A ripe yellow banana",
+      "imageUrl": "https://images.unsplash.com/photo-1668548205391-60358a614b54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5hbmElMjBidW5jaHxlbnwwfHx8fDE3Njc3NjU2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "banana bunch"
+    },
+    {
+      "id": "orange",
+      "description": "A juicy orange",
+      "imageUrl": "https://images.unsplash.com/photo-1580052614034-c55d20bfee3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxvcmFuZ2UlMjBmcnVpdHxlbnwwfHx8fDE3Njc3NjcyMDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orange fruit"
+    },
+    {
+      "id": "strawberry",
+      "description": "Fresh red strawberries",
+      "imageUrl": "https://images.unsplash.com/photo-1566804770468-867f6158bda5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdHJhd2JlcnJpZXN8ZW58MHx8fHwxNzY3NzQ2NTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strawberries"
+    },
+    {
+      "id": "grapes",
+      "description": "A bunch of green grapes",
+      "imageUrl": "https://images.unsplash.com/photo-1686359532306-f95743030ad5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmVlbiUyMGdyYXBlc3xlbnwwfHx8fDE3Njc3OTYxNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green grapes"
+    },
+    {
+      "id": "watermelon",
+      "description": "A slice of watermelon",
+      "imageUrl": "https://images.unsplash.com/photo-1622208489373-1fe93e2c6720?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3YXRlcm1lbG9uJTIwc2xpY2V8ZW58MHx8fHwxNzY3NzQ1NTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "watermelon slice"
+    },
+    {
+      "id": "carrot",
+      "description": "Fresh organic carrots",
+      "imageUrl": "https://images.unsplash.com/photo-1675501342142-d7337a30a038?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXJyb3RzJTIwYnVuY2h8ZW58MHx8fHwxNzY3Nzk2MTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "carrots bunch"
+    },
+    {
+      "id": "broccoli",
+      "description": "A head of broccoli",
+      "imageUrl": "https://images.unsplash.com/photo-1614336215203-05a588f74627?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxicm9jY29saXxlbnwwfHx8fDE3Njc3OTYxNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "broccoli"
+    },
+    {
+      "id": "tomato",
+      "description": "Ripe red tomatoes",
+      "imageUrl": "https://images.unsplash.com/photo-1558818498-28c1e002b655?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0b21hdG9lc3xlbnwwfHx8fDE3Njc3NDY1OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomatoes"
+    },
+    {
+      "id": "cucumber",
+      "description": "A fresh green cucumber",
+      "imageUrl": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjdWN1bWJlcnxlbnwwfHx8fDE3Njc3OTYxNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cucumber"
+    },
+    {
+      "id": "lettuce",
+      "description": "A head of lettuce",
+      "imageUrl": "https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsZXR0dWNlfGVufDB8fHx8MTc2Nzc5NjE0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lettuce"
+    },
+    {
+      "id": "bell-pepper",
+      "description": "A red bell pepper",
+      "imageUrl": "https://images.unsplash.com/photo-1506365069540-904bcc762636?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiZWxsJTIwcGVwcGVyfGVufDB8fHx8MTc2Nzc5NjE0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bell pepper"
+    }
+  ]
+}
